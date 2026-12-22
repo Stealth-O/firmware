@@ -1,7 +1,7 @@
 {
   "counters": {
     "bootloader": 21,
-    "firmware": 77
+    "firmware": 78
   },
   "reservedThrough": {
     "bootloader": 5,
